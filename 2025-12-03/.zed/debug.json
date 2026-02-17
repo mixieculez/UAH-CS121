@@ -1,0 +1,23 @@
+// Project-local debug tasks
+//
+// For more documentation on how to configure debug tasks,
+// see: https://zed.dev/docs/debugger
+[
+  {
+    "label": "Debug main",
+    "build": {
+      "command": "c++",
+      "args": [
+        "-g",
+        "*.cpp",
+        "-o",
+        "main"
+      ],
+      "cwd": "$ZED_WORKTREE_ROOT"
+    },
+    "adapter": "CodeLLDB",
+    "request": "launch",
+    "program": "$ZED_WORKTREE_ROOT/main",
+    "cwd": "$ZED_WORKTREE_ROOT"
+  }
+]

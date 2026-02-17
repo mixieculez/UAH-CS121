@@ -1,0 +1,16 @@
+// Project-local debug tasks
+//
+// For more documentation on how to configure debug tasks,
+// see: https://zed.dev/docs/debugger
+[
+  {
+    "adapter": "CodeLLDB",
+    "label": "g++ (CodeLLDB)",
+    "request": "launch",
+    "name": "g++ (CodeLLDB)",
+    "program": "c++",
+    "args": ["-g", "${file}", "-o", "${fileBaseNameNoExtension}"],
+    "stopOnEntry": false,
+    "cwd": "/Users/mboyer/Documents/Developer/School/2025-11-02"
+  }
+]
